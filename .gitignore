@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+*/node_modules/
+
+# database
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# logs
+*.log
+*.log.*
+npm-debug.log*
+
+# env
+.env
+.env.local
+
+# build
+client/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# workbuddy
+.workbuddy/
+.codebuddy/
+
+# PID files
+*.pid
+
+# Render
+server_run.log
