@@ -2,7 +2,7 @@ const BASE = '';
 
 async function request(url, options = {}) {
   const token = localStorage.getItem('token');
-  const headers = { 'Content-Type': 'application/json', ...options.headers };
+  const headers = { 'Content-Type': 'application/json; charset=UTF-8', ...options.headers };
   if (token) headers['Authorization'] = `Bearer ${token}`;
 
   const res = await fetch(`${BASE}${url}`, { ...options, headers });
